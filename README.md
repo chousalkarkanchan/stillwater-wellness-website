@@ -39,12 +39,12 @@ Deployed on Vercel: https://stillwater-wellness-website.vercel.app — every pus
 - [morphdom](https://github.com/patrick-steele-idem/morphdom) (MIT), loaded from the jsDelivr CDN, patches the page in place between renders.
 - Fonts load from Google Fonts (Bricolage Grotesque and Manrope).
 
-## Before going live
+## About the content
 
-- The studio, practitioners and their bios are fictional placeholders.
-- Replace `[PRICE]`, `[STUDIO ADDRESS]`, `[OPENING HOURS]`, `[PHONE]`, `[EMAIL]` and the other bracketed placeholders.
-- The booking and contact forms show a confirmation screen but do not send anything yet. Connect them to a booking or form service.
-- The practitioner portraits are Unsplash stock photos of real people. Replace them with photos of the actual team.
+- Stillwater is a fictional studio: the practitioners, prices (in Indian rupees), address, hours, phone number and email are realistic sample details for a Mumbai wellness studio, and the footer marks the site as a concept website.
+- The email domain `stillwaterwellnessmumbai.com` was unregistered when the site was built, so it reaches no real inbox. The phone number uses a series that is not allocated to Indian mobiles.
+- The booking and contact forms show a confirmation screen but do not send anything. Connect them to a booking or form service to take real enquiries.
+- The practitioner portraits are Unsplash stock photos of real people, used here for illustration.
 
 ## Photo credits
 
